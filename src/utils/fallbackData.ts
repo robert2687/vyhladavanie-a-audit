@@ -280,7 +280,7 @@ export function generateContextualSlovakLeads(params: {
   const reqIndustry = params.industry || "Stavebníctvo";
   const minEmp = params.minEmployees || 3;
   const maxEmp = params.maxEmployees || 50;
-  const reqCount = Math.max(1, Math.min(params.count || 3, 10));
+  const reqCount = Math.max(1, Math.min(params.count || 3, CURATED_SLOVAK_SMBS.length));
   const keywords = params.customKeywords?.trim() || "";
   const lang = params.language || "sk";
 
